@@ -17,8 +17,7 @@ Many thanks to **Dimest**, for allowing me to write an application based on his 
 
 ## Follow me
 
-If you want to be informed about new projects, follow me on [Instagram](https://www.instagram.com/pwlkx) or [Twitter](https://twitter.com/t_pawlik)
-
+If you want to be informed about new projects, follow me on [Instagram](https://www.instagram.com/syedmd_afsal)
 
 ## Dev
 
